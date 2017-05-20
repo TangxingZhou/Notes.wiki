@@ -1,5 +1,10 @@
 > Author: **Tangxing Zhou**  
-E-mail: *zhoutangxing\@126.com*
+E-mail: *zhoutangxing@126.com*
 
-* [JavaScript](#test)
-* [Python](./Python)
+### [Python](./Python)
+### [JavaScript](./JavaScript)
+### [CSharp](./CSharp)
+### [Shell](./Shell)
+### [Web](./Web)
+### [Tools](./Tools)
+### [Others](./Others)
