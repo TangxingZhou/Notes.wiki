@@ -1,1 +1,1 @@
-Every day is a good day:)
+Every day is a nice day
