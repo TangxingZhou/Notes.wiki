@@ -1,1 +1,1 @@
-### [Back](..) [Home](https://github.com/TangxingZhou/Notes/wiki)
+Every day is a good day:)
