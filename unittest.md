@@ -145,13 +145,13 @@ TestSuite类按照addTest()方法添加用例的顺序执行
 > 不管执行结果是否失败，测试始终标记为失败
 
 ### fixtures
-* setUpModule()/tearDownModule()
+* *setUpModule()/tearDownModule()*
   > 在整个模块的开始与结束时被执行
 
-* setUpClass(cls)/tearDownClass(cls)
+* *setUpClass(cls)/tearDownClass(cls)*
   > 在测试类的开始与结束时被执行  
 需要通过@classmethord进行装饰  
 方法参数为cls(等同于self, 约定俗成的命名)
 
-* setUp(self)/tearDown(self)
+* *setUp(self)/tearDown(self)*
   > 在测试用例的开始与结束时被执行
